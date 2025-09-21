@@ -1,0 +1,12 @@
+﻿Expected visited points
+[(1, 1), (5, 5), (9, 9)]
+Actual visited points
+[(1, 1), (5, 5), (9, 8)]
+Test result (PASS / FAIL)
+FAIL
+
+Failure details — Missing expected in-bounds points
+[(9, 9)]
+
+Failure details — Missing expected in-bounds points
+[(9, 9)]

@@ -1,0 +1,12 @@
+﻿Expected visited points
+[(1, 1), (9, 9)]
+Actual visited points
+[(1, 1), (5, 11), (9, 9)]
+Test result (PASS / FAIL)
+FAIL
+
+Failure details — Outside points (in Actual, outside Rectangle)
+[(5, 11)]
+
+Failure details — Outside points (in Actual, outside Rectangle)
+[(5, 11)]

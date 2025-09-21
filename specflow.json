@@ -1,0 +1,8 @@
+{
+  "language": { "feature": "en-us" },
+  "bindingCulture": { "name": "en-us" },
+  "runtime": {
+    "stopAtFirstError": false,
+    "missingOrPendingStepsOutcome": "Inconclusive"
+  }
+}
